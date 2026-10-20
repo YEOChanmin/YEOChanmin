@@ -7,6 +7,12 @@ MSc student at PGIA, University of Peradeniya, developing experimental tools for
 
 My current work focuses on an ESP32-based lysimeter system that connects sensor measurements, device-local water and nutrient supply, and research records. I am interested in how measurement systems can produce data that are traceable, interpretable and useful for research.
 
+## Research notebook
+
+[**Lysimeter Research Notes**](https://github.com/YEOChanmin/lysimeter-research-notes)
+
+Development notes on field revisions, measurement quality, evidence and reproducibility.
+
 ## Current work
 
 - Developing and revising a lysimeter measurement and monitoring system.
@@ -22,4 +28,4 @@ Plant-water measurement · sensor systems · data quality · reproducible experi
 
 I document design decisions alongside their evidence and limitations. Local tests, device reports, field observations and scientific validation answer different questions, and I keep those distinctions explicit.
 
-Research notes and selected code will be shared here as they are prepared for publication.
+Selected code will be shared as it is prepared for publication.
