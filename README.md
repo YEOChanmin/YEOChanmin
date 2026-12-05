@@ -1,31 +1,9 @@
 # Chanmin Yeo
 
-MSc student at PGIA, University of Peradeniya, developing experimental tools for plant-water research.
+I am pursuing an MSc of Agriculture in Biological System Engineering at PGIA, University of Peradeniya. I designed and built an ESP32-based weighing lysimeter to study how water moves through a planted pot.
 
-**Programme:** MSc of Agriculture in Biological System Engineering  
-**Institution:** PGIA, University of Peradeniya
+When a sensor or its calibration changes, **which measurements can I still compare?** I document those decisions in my [Lysimeter Research Notes](https://github.com/YEOChanmin/lysimeter-research-notes).
 
-My current work focuses on an ESP32-based lysimeter system that connects sensor measurements, device-local water and nutrient supply, and research records. I am interested in how measurement systems can produce data that are traceable, interpretable and useful for research.
-
-## Research notebook
-
-[**Lysimeter Research Notes**](https://github.com/YEOChanmin/lysimeter-research-notes)
-
-Development notes on field revisions, measurement quality, evidence and reproducibility.
-
-## Current work
-
-- Developing and revising a lysimeter measurement and monitoring system.
-- Investigating calibration, missing observations and the effects of field interventions.
-- Documenting the relationship between device actions, stored events and backup evidence.
-- Writing research notes that distinguish observations, hypotheses and verified results.
-
-## Research interests
-
-Plant-water measurement · sensor systems · data quality · reproducible experimental workflows
-
-## Approach
-
-I document design decisions alongside their evidence and limitations. Local tests, device reports, field observations and scientific validation answer different questions, and I keep those distinctions explicit.
-
-Selected code will be shared as it is prepared for publication.
+- **My contribution.** My professor set the research direction. I developed the detailed design and implemented the system with AI assistance, reusing the steel frame from an earlier project. [My contributions and research support](https://github.com/YEOChanmin/lysimeter-research-notes/blob/main/docs/MY_CONTRIBUTIONS.md)
+- **A decision from the field.** A plant platform once reported zero grams when its sensor could not be detected. I trace how I interpreted that record and where calibration took place as I moved from HX711 to ADS1256. [Read the hardware retrospective](https://github.com/YEOChanmin/lysimeter-research-notes/blob/main/journal/from-hx711-to-ads1256.md)
+- **An analysis you can run.** Use six transcribed readings to calculate how much the plant and drainage readings differed from their reference masses. A second example uses invented data to show how filling gaps with zero changes a mean. [Reference-mass calculation](https://github.com/YEOChanmin/lysimeter-research-notes/tree/main/examples/l2-reference-mass-20260922) · [Missing-data example](https://github.com/YEOChanmin/lysimeter-research-notes/tree/main/examples/valid-zero-missing-invalid)
